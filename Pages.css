@@ -1,0 +1,55 @@
+.page-wrapper { display: flex; flex-direction: column; gap: 20px; }
+
+.page-welcome { border-radius: 16px; padding: 32px 36px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; position: relative; overflow: hidden; }
+.page-welcome::before { content: ''; position: absolute; top: -80px; right: -80px; width: 250px; height: 250px; background: radial-gradient(circle, rgba(201,168,76,0.1) 0%, transparent 70%); pointer-events: none; }
+.page-welcome.investor, .page-welcome.entrepreneur { background: linear-gradient(135deg, #0A0A0F 0%, #12121E 100%); border: 1px solid rgba(201,168,76,0.2); }
+.page-welcome h2 { font-size: 22px; font-weight: 800; margin: 0 0 6px; letter-spacing: -0.02em; color: #FFFFFF; }
+.page-welcome p { font-size: 14px; color: #6666AA; margin: 0; }
+
+.welcome-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.welcome-actions button { padding: 10px 20px; border-radius: 8px; font-size: 13px; font-weight: 700; cursor: pointer; border: none; background: linear-gradient(135deg, #C9A84C, #A07830); color: #0A0A0F; transition: all 0.2s; font-family: 'Inter', sans-serif; }
+.welcome-actions button:hover { transform: translateY(-1px); box-shadow: 0 4px 16px rgba(201,168,76,0.35); }
+.welcome-actions button.secondary { background: rgba(255,255,255,0.06); color: #AAAACC; border: 1px solid rgba(255,255,255,0.1); }
+.welcome-actions button.secondary:hover { background: rgba(255,255,255,0.1); color: white; box-shadow: none; }
+
+.stats-row { display: grid; grid-template-columns: repeat(4,1fr); gap: 14px; }
+@media (max-width: 900px) { .stats-row { grid-template-columns: repeat(2,1fr); } }
+
+.stat-card-p { background: #141420; border: 1px solid #1E1E2E; border-radius: 14px; padding: 18px; display: flex; align-items: center; gap: 14px; transition: all 0.2s; position: relative; overflow: hidden; }
+.stat-card-p:hover { border-color: rgba(201,168,76,0.2); transform: translateY(-1px); }
+.stat-card-p::after { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, #C9A84C, #E8C97A); opacity: 0; transition: opacity 0.2s; }
+.stat-card-p:hover::after { opacity: 1; }
+.stat-ico { width: 44px; height: 44px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.stat-val { font-size: 22px; font-weight: 800; margin: 0 0 2px; letter-spacing: -0.02em; }
+.stat-lbl { font-size: 12px; color: #55556A; margin: 0; font-weight: 500; }
+
+.section-card { background: #141420; border: 1px solid #1E1E2E; border-radius: 16px; padding: 22px; }
+.section-title { font-size: 14px; font-weight: 700; color: #F0F0F8; margin: 0 0 18px; letter-spacing: -0.01em; }
+
+.data-table { width: 100%; border-collapse: collapse; }
+.data-table th { font-size: 11px; font-weight: 700; color: #55556A; text-transform: uppercase; letter-spacing: 0.06em; padding: 8px 14px; text-align: left; border-bottom: 1px solid #1E1E2E; background: #0D0D14; }
+.data-table td { padding: 13px 14px; font-size: 13px; color: #AAAACC; border-bottom: 1px solid #1A1A28; }
+.data-table tr:last-child td { border-bottom: none; }
+.data-table tr:hover td { background: rgba(201,168,76,0.03); }
+.td-name { font-weight: 700; color: #F0F0F8; }
+
+.badge { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 600; }
+.badge-purple { background: rgba(201,168,76,0.1); color: #C9A84C; }
+.badge-green  { background: rgba(34,197,94,0.1); color: #22C55E; }
+.badge-blue   { background: rgba(59,130,246,0.1); color: #3B82F6; }
+.badge-red    { background: rgba(239,68,68,0.1); color: #EF4444; }
+
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+@media (max-width: 800px) { .two-col { grid-template-columns: 1fr; } }
+
+.fund-numbers { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+.fund-raised { font-size: 24px; font-weight: 800; color: #C9A84C; letter-spacing: -0.02em; }
+.fund-target { font-size: 13px; color: #55556A; }
+.progress-bar-p { height: 8px; background: #1E1E2E; border-radius: 4px; overflow: hidden; margin-bottom: 8px; }
+.progress-fill-p { height: 100%; background: linear-gradient(90deg, #C9A84C, #E8C97A); border-radius: 4px; transition: width 0.6s ease; }
+.fund-pct { font-size: 13px; color: #C9A84C; font-weight: 600; margin: 0; }
+
+.milestone-list { display: flex; flex-direction: column; gap: 12px; }
+.milestone-row { display: flex; align-items: center; gap: 10px; font-size: 13px; color: #6666AA; padding: 8px 0; border-bottom: 1px solid #1A1A28; }
+.milestone-row:last-child { border-bottom: none; }
+.milestone-label.done { color: #22C55E; font-weight: 600; }
